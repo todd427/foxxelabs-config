@@ -1,4 +1,4 @@
-# <span style="color:#1B4F72">Reading the Fuzz</span>
+# <span style="color:#1B4F72">Sussing It Out</span>
 ### <span style="color:#16A085">The recognition discipline at the heart of AI orchestration</span>
 
 <span style="color:#7F8C8D">**Brief — May 2026** · Author: Todd McCaffrey · NFQ Level 9 · 10 ECTS · 10-week studio</span>
@@ -8,7 +8,7 @@
 
 ## <span style="color:#1B4F72">What the course teaches</span>
 
-*Reading the Fuzz* teaches the recognition skill that every other orchestration skill depends on: identifying what kind of uncertainty a professional situation primarily presents, articulating it precisely enough to work with, and refusing to defer to a tool's confident-sounding output when judgement is the orchestrator's job.
+*Sussing It Out* teaches the recognition skill that every other orchestration skill depends on: identifying what kind of uncertainty a professional situation primarily presents, articulating it precisely enough to work with, and refusing to defer to a tool's confident-sounding output when judgement is the orchestrator's job.
 
 This is the layer most current AI training skips. Courses teach learners *how to use the tools*; this course teaches learners *how to read the situation* the tools are being used in. Without the reading, the tools mislead. With it, they become directable.
 
@@ -50,7 +50,7 @@ No examinations. Fuzz Portfolio (30%) · Hybrid Critique Exercises (20%) · Arti
 
 ## <span style="color:#1B4F72">What graduates take away</span>
 
-A felt recognition vocabulary applied to their own domain. The discipline to resist *Borrowed Authority* in professional practice. A documented reading of a real situation from their own current work, defended in front of cohort and external critics. A Level 9 micro-credential at 10 ECTS, stackable toward *Orchestrating Under Fuzz* (Course 2) and onward toward a Postgraduate Certificate.
+A felt recognition vocabulary applied to their own domain. The discipline to resist *Borrowed Authority* in professional practice. A documented reading of a real situation from their own current work, defended in front of cohort and external critics. A Level 9 micro-credential at 10 ECTS, stackable toward *Sorting It Out* (Course 2) and onward toward a Postgraduate Certificate.
 
 ## <span style="color:#1B4F72">Audience</span>
 
@@ -68,4 +68,4 @@ NFQ Level 9 · 10 ECTS · 10-week studio · Cohort up to 20 · Studio sessions p
 
 ---
 
-<span style="color:#7F8C8D">*Part of the *Orchestrated Cognition* programme. The companion course, *Orchestrating Under Fuzz*, builds the response patterns and integration project on top of this recognition foundation. Either course is a complete credential in its own right; together they form a 20-ECTS Level 9 sequence.*</span>
+<span style="color:#7F8C8D">*Part of the *Orchestrated Cognition* programme. The companion course, *Sorting It Out*, builds the response patterns and integration project on top of this recognition foundation. Either course is a complete credential in its own right; together they form a 20-ECTS Level 9 sequence.*</span>

@@ -29,7 +29,7 @@ Three commitments follow:
 
 ---
 
-## <span style="color:#1B4F72">2. The Central Move: Read the Fuzz Before Responding to It</span>
+## <span style="color:#1B4F72">2. The Central Move: Suss It Out Before Responding</span>
 
 The course's load-bearing claim is that fuzzy goals are not all the same kind of fuzzy, and that the appropriate orchestration response *depends on which kind of fuzz you are in*. Running the wrong playbook against the wrong fuzz makes things worse. The recognition skill — *which kind of fuzz is this?* — is therefore prior to every other skill in the course.
 
@@ -100,7 +100,7 @@ On successful completion of this module, a learner will be able to:
 
 Twelve weeks. Three movements of four weeks each. The movements compose: recognition → response → integration.
 
-### <span style="color:#16A085">Movement I — Reading the Fuzz (Weeks 1–4)</span>
+### <span style="color:#16A085">Movement I — Sussing It Out (Weeks 1–4)</span>
 
 The recognition skill. By the end of Movement I, learners can identify which kind of fuzz they are in, articulate it precisely, and notice when their tools are shaping the question.
 
@@ -248,7 +248,7 @@ The course applies these traditions to a domain — orchestrated AI systems agai
 
 ## <span style="color:#1B4F72">12. Changelog</span>
 
-<span style="color:#7F8C8D">**v0.2 — May 2026.**</span> Schema-first frame abandoned; example-first frame adopted. Six anchor cases (Niamh, Cormac, Saoirse, Aoife, Ronan, Méabh) introduced as the course's typological spine. Movement I restructured around recognition (reading the fuzz). Movement II restructured around patterns-as-responses-to-fuzz-types rather than generic composition. *Borrowed Authority* surfaced as the through-line anti-pattern. Audience committed: mid-career professionals with domain depth, no coding prerequisite. Assessment weightings adjusted to reflect critique and catalogue-contribution work.
+<span style="color:#7F8C8D">**v0.2 — May 2026.**</span> Schema-first frame abandoned; example-first frame adopted. Six anchor cases (Niamh, Cormac, Saoirse, Aoife, Ronan, Méabh) introduced as the course's typological spine. Movement I restructured around recognition (sussing it out). Movement II restructured around patterns-as-responses-to-fuzz-types rather than generic composition. *Borrowed Authority* surfaced as the through-line anti-pattern. Audience committed: mid-career professionals with domain depth, no coding prerequisite. Assessment weightings adjusted to reflect critique and catalogue-contribution work.
 
 <span style="color:#7F8C8D">**v0.1 — May 2026.**</span> Initial draft. Schema-first frame (subsequently rejected as inappropriate to fuzzy-knowledge work). Block library / composition grammar / studio structure established.
 

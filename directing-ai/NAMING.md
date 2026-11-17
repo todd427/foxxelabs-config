@@ -4,7 +4,7 @@
 
 - **Discipline:** *Directing AI* — the credential name (Minor, PgCert, MSc, PhD in *Directing AI*).
 - **Framework:** *Orchestrated Cognition* — the intellectual position the discipline rests on.
-- **Courses:** *Reading the Fuzz*, *Orchestrating Under Fuzz*, *Orchestrating at Scale* — specific developmental moves.
+- **Courses:** *Sussing It Out*, *Sorting It Out*, *Orchestrating at Scale* — specific developmental moves.
 - **Anti-pattern:** *Borrowed Authority* — embedded in the discipline name by putting the human in the subject position and AI in the object position.
 
 Programme name plain on the surface and rich underneath; framework name evocative; course names characterful. Each tier does its proper job; no tier conflates roles.
@@ -23,9 +23,15 @@ Rejected alternatives: *AI Orchestration* (becoming generic in industry), *Orche
 ## Italicisation convention
 
 - Italicise *Directing AI* as a proper noun (the discipline name). Do **not** italicise "directing AI" as a verb phrase.
-- Same convention for *Orchestrated Cognition* (framework), *Borrowed Authority* (anti-pattern), course names (*Reading the Fuzz*, *Orchestrating Under Fuzz*, *Orchestrating at Scale*), and pattern names.
+- Same convention for *Orchestrated Cognition* (framework), *Borrowed Authority* (anti-pattern), course names (*Sussing It Out*, *Sorting It Out*, *Orchestrating at Scale*), and pattern names.
 - Within module names in tables (e.g. "Patterns of Directing AI"), do **not** italicise — the whole module name functions as the unit. Same convention as not italicising "Business Administration" inside "Master of Business Administration".
 - In document title headings the discipline name is plain (it IS the title); in body text it gets italicised as a proper-noun reference.
+
+---
+
+## Change log
+
+- 2026-11-17: courses renamed. *Reading the Fuzz* became *Sussing It Out*; *Orchestrating Under Fuzz* became *Sorting It Out*. The briefs moved to `Sussing_It_Out_Brief.md` and `Sorting_It_Out_Brief.md`. The old first-course name was dropped as meaning nothing and sounding pretentious. *Orchestrating at Scale* is unchanged. "Fuzz" as a term for an uncertain situation still appears in the body text of these documents.
 
 ---
 

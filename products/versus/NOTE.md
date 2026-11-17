@@ -22,7 +22,7 @@ on personality, safety calibration, and real usefulness in one shot.
 
 Neutrality is the moat — **no paid placement.** Value capture is indirect:
 
-1. **Top-of-funnel for the Directing AI / Reading the Fuzz (aithint) education** —
+1. **Top-of-funnel for the Directing AI / Sussing It Out (aithint) education** —
    it demonstrates the exact thesis the courses teach (models diverge; you must judge).
 2. **Audience capture** (email / "monthly head-to-head") → funnel to FoxxeLabs.
 3. **"Which AI for you?" recommender** — the CTA slot already stubbed in the page.
@@ -35,4 +35,4 @@ Plus/Pro" referral mostly earns nothing — funnel + audience is the play.
 ## Relationship to other projects
 
 - **Duel** — sibling; shares the engine/look. Duel = deep two-Claude power tool; Versus = broad N-AI consumer showcase.
-- **aithint** — distinct. aithint is the *course* ("Reading the Fuzz" pilot in the Directing AI programme); Versus is a consumer literacy/decision tool. Versus can feed aithint, but is not part of it.
+- **aithint** — distinct. aithint is the *course* ("Sussing It Out" pilot in the Directing AI programme); Versus is a consumer literacy/decision tool. Versus can feed aithint, but is not part of it.

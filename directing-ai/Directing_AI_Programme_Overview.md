@@ -41,9 +41,9 @@ Three 10-ECTS courses at NFQ Level 9, totalling 30 ECTS. Studio model with maste
 
 | Course | ECTS | Cohort cap | Audience |
 |---|---:|---:|---|
-| Reading the Fuzz | 10 | 20 | Senior practitioners |
-| Orchestrating Under Fuzz | 10 | 12–16 | Practitioners (prereq: Reading the Fuzz) |
-| Orchestrating at Scale | 10 | 10–12 | Senior leaders (prereq: Orchestrating Under Fuzz) |
+| Sussing It Out | 10 | 20 | Senior practitioners |
+| Sorting It Out | 10 | 12–16 | Practitioners (prereq: Sussing It Out) |
+| Orchestrating at Scale | 10 | 10–12 | Senior leaders (prereq: Sorting It Out) |
 
 Graduates leave with working orchestration practice, a defended studio project, contributions to the discipline's pattern catalogue, and a Level 9 Postgraduate Certificate.
 
@@ -72,7 +72,7 @@ The four tiers form a coherent lifelong programme. The undergraduate minor estab
 
 This articulation matters institutionally. ATU students who take the undergraduate minor become natural candidates for the PG Cert at mid-career, for the MSc when they want a research-bearing qualification, and for the PhD when they want academic standing. ATU recruits its own future cohorts at every level.
 
-## <span style="color:#1B4F72">The central move — Read the Fuzz Before Responding to It</span>
+## <span style="color:#1B4F72">The central move — Suss It Out Before Responding</span>
 
 The programme teaches recognition first. Six anchor cases — composite figures drawn from real professional work — span the kinds of fuzzy professional situations directing AI actually encounters:
 
@@ -139,7 +139,7 @@ This overview is the entry point to a portfolio of supporting documents. Dependi
 
 <span style="color:#34495E">**For the undergraduate programme detail**</span> → *Minor in Directing AI* programme brief (six modules across four years)
 
-<span style="color:#34495E">**For the postgraduate programme detail**</span> → Individual course briefs for *Reading the Fuzz*, *Orchestrating Under Fuzz*, and *Orchestrating at Scale* (Level 9 PG Cert)
+<span style="color:#34495E">**For the postgraduate programme detail**</span> → Individual course briefs for *Sussing It Out*, *Sorting It Out*, and *Orchestrating at Scale* (Level 9 PG Cert)
 
 <span style="color:#34495E">**For the master's and doctoral tier detail**</span> → *MSc in Directing AI* programme brief and *PhD in Directing AI* programme brief (both in development; structural outlines available)
 

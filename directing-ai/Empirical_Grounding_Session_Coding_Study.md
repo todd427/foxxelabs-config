@@ -2,7 +2,7 @@
 
 <span style="color:#7c2d12">**Status:**</span> Paper plan and instrument spec. First empirical paper of the *Directing AI* discipline; candidate first submission for the ATU research PhD.
 <span style="color:#7c2d12">**Created:**</span> 2026-09-16
-<span style="color:#7c2d12">**Position:**</span> Evidence base under *Orchestrated Cognition*. The extraction-and-coding tool becomes the week-one instrument for *Reading the Fuzz*.
+<span style="color:#7c2d12">**Position:**</span> Evidence base under *Orchestrated Cognition*. The extraction-and-coding tool becomes the week-one instrument for *Sussing It Out*.
 <span style="color:#7c2d12">**Naming:**</span> No new project name. Filed under *Directing AI* per NAMING.md (2026-05-11). "Comhar" was considered and rejected on 2026-09-16 — collides with Comhoibrí in speech and would fragment the existing three-tier naming.
 
 ---
@@ -39,8 +39,8 @@ The study operationalises the framework. Each layer of the practice corresponds 
 
 | Layer | What the practitioner does | Course | Measurable in this study |
 |---|---|---|---|
-| **Measure** | Export own history; obtain own mode split and correction rate | *Reading the Fuzz* | Mode distribution; correction rate (RQ1, RQ2) |
-| **Scaffold** | Verify-before-assert with inference/verified flag; externalised memory (Mnemos); consulted risk gauge (Tomhas); handoff briefs separating deciding from doing; side-by-side comparison (Beirt) | *Orchestrating Under Fuzz* | Tomhas band by mode; risk vs later-corrected error (RQ3) |
+| **Measure** | Export own history; obtain own mode split and correction rate | *Sussing It Out* | Mode distribution; correction rate (RQ1, RQ2) |
+| **Scaffold** | Verify-before-assert with inference/verified flag; externalised memory (Mnemos); consulted risk gauge (Tomhas); handoff briefs separating deciding from doing; side-by-side comparison (Beirt) | *Sorting It Out* | Tomhas band by mode; risk vs later-corrected error (RQ3) |
 | **Register** | Earned peer mode: push back, be pushed back on, delegate build and review it; coworkers (Comhoibrí) | *Orchestrating at Scale* | Output type by mode; build-to-think shift as agentic tooling arrives (RQ1, RQ4) |
 
 *Borrowed Authority* made measurable: oracle use with a correction rate near zero is the anti-pattern in its resting state. The framework's falsification test is that adopting the Scaffold layer must move a practitioner's correction rate off zero within a month; if it does not, the framework has failed for that person.

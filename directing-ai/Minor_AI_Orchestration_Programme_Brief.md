@@ -4,7 +4,7 @@
 <span style="color:#7F8C8D">**Programme brief — May 2026** · Author: Todd McCaffrey</span>
 <span style="color:#7F8C8D">**Structure:** Six modules · 55 ECTS · Years 1–4 of an honours undergraduate degree · NFQ Levels 6/7/8</span>
 <span style="color:#7F8C8D">**Position:** Cross-faculty minor available to students of any primary undergraduate programme, starting in Year 1</span>
-<span style="color:#7F8C8D">**Articulation:** Graduates progress naturally to *Reading the Fuzz* (Level 9) later in their careers</span>
+<span style="color:#7F8C8D">**Articulation:** Graduates progress naturally to *Sussing It Out* (Level 9) later in their careers</span>
 <span style="color:#7F8C8D">**Note:** Title and references to "AI Orchestration" within this document predate the discipline-name consolidation to *Directing AI*. Content is current; a naming pass renaming the programme to *Minor in Directing AI* is outstanding work flagged in `directing-ai/Directing_AI_Programme_Overview.md`.</span>
 
 ---
@@ -57,7 +57,7 @@ The recognition module. By Year 2 the student has a year of vocabulary, baseline
 
 The module teaches the six fuzz types in depth, the skill of reading hybrid situations, the practice of articulating fuzz precisely, and the discipline of catching framing capture. *Borrowed Authority* is named explicitly here as a programme spine and is engaged at a depth the Year 1 modules could not support. The pedagogy mixes case-method seminars with structured articulation exercises drawn from cases across professional domains. Assessment: fuzz portfolio, articulated-fuzz documents, *Borrowed Authority* detection log (drawing on a full year of journal entries), recognition test (case-based, not multiple-choice).
 
-This module corresponds roughly to Movement I of the Level 9 *Reading the Fuzz* course, taught at undergraduate stakes with substantially more scaffolding.
+This module corresponds roughly to Movement I of the Level 9 *Sussing It Out* course, taught at undergraduate stakes with substantially more scaffolding.
 
 ### <span style="color:#16A085">Year 3 — Patterns and Composition</span>
 
@@ -123,7 +123,7 @@ Most importantly: the *Borrowed Authority* discipline as a habit established at 
 
 ## <span style="color:#1B4F72">Articulation with the Level 9 programme</span>
 
-The undergraduate minor is the developmental foundation for the Level 9 *Orchestrated Cognition* programme. Graduates do not take *Reading the Fuzz* immediately — they need three to five years of professional practice in their primary discipline first, to build the domain depth, stakes-bearing experience, and critique muscle the Level 9 course requires. The minor produces graduates ready to *develop* into senior orchestrators through professional practice; the Level 9 programme refines them once that practice has matured.
+The undergraduate minor is the developmental foundation for the Level 9 *Orchestrated Cognition* programme. Graduates do not take *Sussing It Out* immediately — they need three to five years of professional practice in their primary discipline first, to build the domain depth, stakes-bearing experience, and critique muscle the Level 9 course requires. The minor produces graduates ready to *develop* into senior orchestrators through professional practice; the Level 9 programme refines them once that practice has matured.
 
 This articulation matters institutionally. ATU graduates of the undergraduate minor become natural candidates for the Level 9 programme later in their careers, producing a coherent lifelong-learning pathway through one institution.
 

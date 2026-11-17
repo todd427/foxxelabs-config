@@ -2,7 +2,7 @@
 ### <span style="color:#16A085">Leading AI orchestration in organisations</span>
 
 <span style="color:#7F8C8D">**Brief — May 2026** · Author: Todd McCaffrey · NFQ Level 9 · 10 ECTS · 10-week studio</span>
-<span style="color:#7F8C8D">**Course 3 of the *Orchestrated Cognition* programme** · Completes the Postgraduate Certificate (30 ECTS) · Prerequisite: *Orchestrating Under Fuzz* or demonstrated equivalent</span>
+<span style="color:#7F8C8D">**Course 3 of the *Orchestrated Cognition* programme** · Completes the Postgraduate Certificate (30 ECTS) · Prerequisite: *Sorting It Out* or demonstrated equivalent</span>
 
 ---
 
@@ -70,7 +70,7 @@ Senior practitioners with demonstrated individual orchestration competence. Head
 
 ## <span style="color:#1B4F72">Prerequisites</span>
 
-*Orchestrating Under Fuzz* completed, or admission by portfolio review demonstrating equivalent individual orchestration competence — including a defended studio project at scale comparable to the Course 2 final defence. Senior professional standing strongly preferred (typically 8+ years' post-qualification experience with leadership responsibility). All other prerequisites from the earlier courses apply.
+*Sorting It Out* completed, or admission by portfolio review demonstrating equivalent individual orchestration competence — including a defended studio project at scale comparable to the Course 2 final defence. Senior professional standing strongly preferred (typically 8+ years' post-qualification experience with leadership responsibility). All other prerequisites from the earlier courses apply.
 
 ## <span style="color:#1B4F72">Scope</span>
 
@@ -82,4 +82,4 @@ NFQ Level 9 · 10 ECTS · 10-week studio · Cohort capped at 10–12 (smaller th
 
 ---
 
-<span style="color:#7F8C8D">*Part of the *Orchestrated Cognition* programme. Together with *Reading the Fuzz* and *Orchestrating Under Fuzz*, this course completes a 30-ECTS Level 9 Postgraduate Certificate. Future programme expansion may include domain-specialisation courses (clinical, legal, research) and a Postgraduate Diploma or MSc pathway.*</span>
+<span style="color:#7F8C8D">*Part of the *Orchestrated Cognition* programme. Together with *Sussing It Out* and *Sorting It Out*, this course completes a 30-ECTS Level 9 Postgraduate Certificate. Future programme expansion may include domain-specialisation courses (clinical, legal, research) and a Postgraduate Diploma or MSc pathway.*</span>

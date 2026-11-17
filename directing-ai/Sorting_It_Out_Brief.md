@@ -1,14 +1,14 @@
-# <span style="color:#1B4F72">Orchestrating Under Fuzz</span>
+# <span style="color:#1B4F72">Sorting It Out</span>
 ### <span style="color:#16A085">The studio course in AI orchestration</span>
 
 <span style="color:#7F8C8D">**Brief — May 2026** · Author: Todd McCaffrey · NFQ Level 9 · 10 ECTS · 10-week studio</span>
-<span style="color:#7F8C8D">**Course 2 of the *Orchestrated Cognition* programme** · Prerequisite: *Reading the Fuzz* or demonstrated equivalent</span>
+<span style="color:#7F8C8D">**Course 2 of the *Orchestrated Cognition* programme** · Prerequisite: *Sussing It Out* or demonstrated equivalent</span>
 
 ---
 
 ## <span style="color:#1B4F72">What the course teaches</span>
 
-*Orchestrating Under Fuzz* is the studio course. Learners arrive with the recognition skill from *Reading the Fuzz* and spend ten weeks building the response capacity — the patterns of orchestration that match specific kinds of fuzz, applied to a real integration project from the learner's own professional domain, defended in front of external critics at the end.
+*Sorting It Out* is the studio course. Learners arrive with the recognition skill from *Sussing It Out* and spend ten weeks building the response capacity — the patterns of orchestration that match specific kinds of fuzz, applied to a real integration project from the learner's own professional domain, defended in front of external critics at the end.
 
 The course is built around the principle that orchestration cannot be lectured into people. It has to be practised under master supervision, against real work, with real stakes, with peer critique as part of the discipline. Architectural studios, surgical residencies, and the writers' workshop have known this for a century. This course applies the same model to AI orchestration.
 
@@ -58,15 +58,15 @@ No examinations. Pattern Application Exercises (20%, distributed across Weeks 1�
 
 ## <span style="color:#1B4F72">What graduates take away</span>
 
-Working orchestration practice applied to their own domain. A documented studio project defended in front of external critics. Contributions to a living pattern catalogue under the programme's name. The discipline to compose AI orchestrations professionally — and to refuse to ship work that depends on *Borrowed Authority* rather than the orchestrator's own judgement. A Level 9 micro-credential at 10 ECTS, completing (with *Reading the Fuzz*) a 20-ECTS Level 9 sequence stackable toward a Postgraduate Certificate.
+Working orchestration practice applied to their own domain. A documented studio project defended in front of external critics. Contributions to a living pattern catalogue under the programme's name. The discipline to compose AI orchestrations professionally — and to refuse to ship work that depends on *Borrowed Authority* rather than the orchestrator's own judgement. A Level 9 micro-credential at 10 ECTS, completing (with *Sussing It Out*) a 20-ECTS Level 9 sequence stackable toward a Postgraduate Certificate.
 
 ## <span style="color:#1B4F72">Audience</span>
 
-Graduates of *Reading the Fuzz*, plus admitted-by-portfolio practitioners with demonstrated equivalent recognition competence. Mid-career professionals who exercise independent judgement in their domain and are ready to put orchestration into supervised, critiqued, real-stakes practice on a substantial project of their own choosing.
+Graduates of *Sussing It Out*, plus admitted-by-portfolio practitioners with demonstrated equivalent recognition competence. Mid-career professionals who exercise independent judgement in their domain and are ready to put orchestration into supervised, critiqued, real-stakes practice on a substantial project of their own choosing.
 
 ## <span style="color:#1B4F72">Prerequisites</span>
 
-*Reading the Fuzz* completed, or admission by portfolio review demonstrating equivalent recognition competence — including a documented fuzz reading of a real piece of the applicant's professional work and at least one detected and articulated *Borrowed Authority* moment from their own practice. All other prerequisites from *Reading the Fuzz* apply.
+*Sussing It Out* completed, or admission by portfolio review demonstrating equivalent recognition competence — including a documented fuzz reading of a real piece of the applicant's professional work and at least one detected and articulated *Borrowed Authority* moment from their own practice. All other prerequisites from *Sussing It Out* apply.
 
 ## <span style="color:#1B4F72">Format</span>
 
@@ -74,4 +74,4 @@ NFQ Level 9 · 10 ECTS · 10-week studio · Cohort capped at 12–16 · Studio s
 
 ---
 
-<span style="color:#7F8C8D">*Part of the *Orchestrated Cognition* programme. *Reading the Fuzz* is the recognition foundation this course is built on. Together the two courses form a 20-ECTS Level 9 sequence stackable toward a Postgraduate Certificate.*</span>
+<span style="color:#7F8C8D">*Part of the *Orchestrated Cognition* programme. *Sussing It Out* is the recognition foundation this course is built on. Together the two courses form a 20-ECTS Level 9 sequence stackable toward a Postgraduate Certificate.*</span>

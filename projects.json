@@ -475,7 +475,7 @@
       "deadline": null,
       "next_action": "CC brief for extract_sessions.py (three export formats + feature set); ATU ethics application for the session-coding study; ask Anthony Carty to act as second coder",
       "depends_on": ["Mnemos", "Tomhas", "Beirt"],
-      "strategic_role": "The discipline — Todd's teaching, research and framework line: Directing AI (discipline) / Orchestrated Cognition (framework) / Reading the Fuzz, Orchestrating Under Fuzz, Orchestrating at Scale (courses) / Borrowed Authority (anti-pattern). Spine of the ATU research PhD and the ATU teaching route.",
+      "strategic_role": "The discipline — Todd's teaching, research and framework line: Directing AI (discipline) / Orchestrated Cognition (framework) / Sussing It Out, Sorting It Out, Orchestrating at Scale (courses) / Borrowed Authority (anti-pattern). Spine of the ATU research PhD and the ATU teaching route.",
       "notes": "Naming architecture fixed 2026-05-11 (directing-ai/NAMING.md). Programme, founding plan, course designs and briefs under directing-ai/. First empirical paper specified 2026-09-16: 'Build, Think, Ask' — session-level four-mode coding (build/think/lookup/admin) of the 2023–2026 ChatGPT + claude.ai + Claude Code exports, joined to Tomhas rollups; see directing-ai/Empirical_Grounding_Session_Coding_Study.md. Release is classifier + feature table, never transcripts. 'Comhar' considered as a framework name and rejected (collides with Comhoibrí; existing naming already covers it).",
       "created_approx": "2026-05"
     },
