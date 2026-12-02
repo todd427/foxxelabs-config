@@ -287,4 +287,4 @@ Home-lab power and residential broadband are not an uptime guarantee. Each produ
 4. With every fleet backend stopped, `size="M"` raises `NoBackendAvailable`, and the same call with `allow_paid=True` lands on a paid backend with `cost_usd` logged.
 5. `llm-access` 0.1.0 is on PyPI. treoir, deis and imeall run on it. foxxelabs-astro runs on the JS shim with unchanged output.
 6. `llm-access usage --since 7d` reports per-caller totals with request ids matched between caller and container logs.
-7. Both repos are registered in Riaú with their repo URLs.
+7. Both repos are registered in Rialú with their repo URLs.
